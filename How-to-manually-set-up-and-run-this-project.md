@@ -1,6 +1,9 @@
-### Set up your host
+### Set up your host in settings
+* 
 
 ### Set up your server
+
+### Start the server
 
 ### Set up users
 
