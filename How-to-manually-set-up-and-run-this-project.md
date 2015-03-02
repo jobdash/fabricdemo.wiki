@@ -1,7 +1,7 @@
 ### Set up your server
 
 ### Set up your credentials on the server
-
+    ssh-copy-id root@<ip-address>
 
 ### Set up your host in settings
 * 
