@@ -5,13 +5,13 @@
 ### Set up users
 
 ### Clone your repo
-git clone git@github.com:jobdash/fabricdemo.git
+    git clone git@github.com:jobdash/fabricdemo.git
 
 ### Virtualenv
-mkvirtualenv fabdemo
+    mkvirtualenv fabdemo
 
 ### Install Pip requirements
-pip install -r requirements.txt
+    pip install -r requirements.txt
 
 ## Run django
-./manage.py runserver --settings=fabdemo.settings.dev
+    ./manage.py runserver --settings=fabdemo.settings.dev
