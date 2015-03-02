@@ -2,8 +2,15 @@
 
 ### Set up your server
 
-* Set up users
-* clone your repo: git clone git@github.com:jobdash/fabricdemo.git
-* Virtualenv
-* Install Pip requirements
+### Set up users
+
+### Clone your repo
+git clone git@github.com:jobdash/fabricdemo.git
+
+### Virtualenv
+mkvirtualenv fabdemo
+
+### Install Pip requirements
+pip install -r requirements.txt
+
 * 
