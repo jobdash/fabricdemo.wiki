@@ -1,7 +1,10 @@
+### Set up your server
+
+### Set up your credentials on the server
+
+
 ### Set up your host in settings
 * 
-
-### Set up your server
 
 ### Start the server
 
