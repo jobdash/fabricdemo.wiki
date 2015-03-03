@@ -30,11 +30,18 @@ Add the following line
 ### Install packages on server
     sudo apt-get install build-essential git libncurses5-dev nginx python-dev python-pip supervisor
 
-### Virtualenv
+### Install Virtualenv
     sudo pip install virtualenv virtualenvwrapper
     echo "" >> .bashrc
     echo "source /usr/local/bin/virtualenvwrapper.sh" >> .bashrc
     exit
+
+### Make a virtualenv
+    mkvirtualenv fabdemo
+    echo "" >> ~/.virtualenvs/fabdemo/bin/postactive
+    echo "export DJANGO_SETTINGS_MODULE='jobdash.settings.dev_server'" >>      ~/.virtualenvs/jobdash_env/bin/postactivate
+    touch ~/.virtualenvs/jobdash_env/.project
+    echo "/home/ubuntu/fabricdemo" >> ~/.virtualenvs/fabdemo/.project
 
 ### Clone your repo
     git clone git@github.com:jobdash/fabricdemo.git
