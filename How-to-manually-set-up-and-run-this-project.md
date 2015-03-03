@@ -2,9 +2,6 @@
 * Go to your IAAS, PAAS, host of choice
 * Setup the server
 
-### Set up your credentials on the server
-    ssh-copy-id root@<ip.address>
-
 ### Login to the server
     ssh root@<ip.address>
 
