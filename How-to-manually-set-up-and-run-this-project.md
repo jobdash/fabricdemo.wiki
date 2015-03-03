@@ -9,6 +9,16 @@
 ### Install packages on server
     apt get install build-essential git libncurses5-dev nginx python-dev python-pip supervisor
 
+### Virtualenv
+pip install virtualenv
+pip install virtualenvwrapper
+
+### Clone your repo
+    git clone git@github.com:jobdash/fabricdemo.git
+
+### Install Pip requirements
+    pip install -r requirements.txt
+
 ### Copy server files
 
 ### Start the server
@@ -16,14 +26,12 @@
 
    GUNICORN COMMAND HERE
 
-### Clone your repo
-    git clone git@github.com:jobdash/fabricdemo.git
+
 
 ### Virtualenv
     mkvirtualenv fabdemo
 
-### Install Pip requirements
-    pip install -r requirements.txt
+
 
 ## Run django
     ./manage.py runserver --settings=fabdemo.settings.dev
