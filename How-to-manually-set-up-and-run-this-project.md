@@ -17,7 +17,7 @@
 
 # User privilege specification
     root    ALL=(ALL:ALL) ALL
-    Add the following line
+Add the following line
 
     ubuntu  ALL=(ALL) NOPASSWD: ALL
 
