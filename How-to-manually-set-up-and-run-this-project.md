@@ -44,8 +44,8 @@ Add the following line
     echo "/home/ubuntu/fabricdemo" >> ~/.virtualenvs/fabdemo/.project
 
 ### Add ssh key to github
-ssh-keygen -t rsa -C <your@email.com>
-$ cat ~/.ssh/id_rsa.pub
+    ssh-keygen -t rsa -C <your@email.com>
+    $ cat ~/.ssh/id_rsa.pub
 
 ### Clone your repo
     git clone git@github.com:jobdash/fabricdemo.git
