@@ -39,8 +39,8 @@ Add the following line
 ### Make a virtualenv
     mkvirtualenv fabdemo
     echo "" >> ~/.virtualenvs/fabdemo/bin/postactive
-    echo "export DJANGO_SETTINGS_MODULE='jobdash.settings.dev_server'" >>      ~/.virtualenvs/jobdash_env/bin/postactivate
-    touch ~/.virtualenvs/jobdash_env/.project
+    echo "export DJANGO_SETTINGS_MODULE='fabricdemo.settings.dev_server'" >>      ~/.virtualenvs/fabdemo/bin/postactivate
+    touch ~/.virtualenvs/fabdemo_env/.project
     echo "/home/ubuntu/fabricdemo" >> ~/.virtualenvs/fabdemo/.project
 
 ### Add ssh key to github
