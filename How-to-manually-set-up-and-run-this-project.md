@@ -9,9 +9,17 @@
 ### Login to the server
     ssh root@107.170.250.36
 
-### Create the user and give root privileges
+### Create the user and 
     adduser root
     visudo
+
+### Give root privileges
+
+# User privilege specification
+    root    ALL=(ALL:ALL) ALL
+    Add the following line
+
+    ubuntu  ALL=(ALL) NOPASSWD: ALL
 
 ### Update the OS
     sudo apt-get update
