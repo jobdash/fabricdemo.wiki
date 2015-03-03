@@ -15,7 +15,7 @@
 
 ### Give root privileges
 
-# User privilege specification
+### User privilege specification
     root    ALL=(ALL:ALL) ALL
 Add the following line
 
