@@ -12,6 +12,7 @@
 ### Virtualenv
 pip install virtualenv
 pip install virtualenvwrapper
+virtualenv fabdemo
 
 ### Clone your repo
     git clone git@github.com:jobdash/fabricdemo.git
@@ -24,10 +25,9 @@ pip install virtualenvwrapper
 ### Start the server
     service nginx restart
 
-### Virtualenv
-    virtualenv fabdemo
-
-
+### Gunicorn
+    service supervisor stop
+    service supervisor start
 
 ## Run django
     ./manage.py runserver --settings=fabdemo.settings.dev
