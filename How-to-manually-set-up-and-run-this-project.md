@@ -10,9 +10,9 @@
     apt get install build-essential git libncurses5-dev nginx python-dev python-pip supervisor
 
 ### Virtualenv
-pip install virtualenv
-pip install virtualenvwrapper
-virtualenv fabdemo
+    pip install virtualenv
+    pip install virtualenvwrapper
+    virtualenv fabdemo
 
 ### Clone your repo
     git clone git@github.com:jobdash/fabricdemo.git
