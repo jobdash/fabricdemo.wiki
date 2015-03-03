@@ -56,7 +56,13 @@ Add the following line
 ### Install Pip requirements
     pip install -r requirements.txt
 
-### Setup server WORK TO BE DONE HERE
+### Setup server
+
+    sudo rm /etc/nginx/sites-enabled/default
+    sudo touch /etc/nginx/sites-available/fabricdemo.conf
+    cd /etc/nginx/sites-enabled
+    sudo ln -s ../sites-available/fabricdemo.conf
+    sudo vim /etc/nginx/sites-available/fabricdemo.conf
 
 ### Start the server
     service nginx restart
