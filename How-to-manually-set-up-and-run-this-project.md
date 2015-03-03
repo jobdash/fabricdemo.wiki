@@ -17,9 +17,6 @@
 
 ### User privilege specification
     root    ALL=(ALL:ALL) ALL
-Add the following line
-
-    ubuntu  ALL=(ALL) NOPASSWD: ALL
 
 ### Update the OS
     sudo apt-get update
@@ -28,12 +25,13 @@ Add the following line
     sudo reboot
 
 ### Install packages on server
-    apt-get install build-essential git libncurses5-dev nginx python-dev python-pip supervisor
+    sudo apt-get install build-essential git libncurses5-dev nginx python-dev python-pip supervisor
 
 ### Virtualenv
-    pip install virtualenv
-    pip install virtualenvwrapper
-    virtualenv fabdemo
+    sudo pip install virtualenv virtualenvwrapper
+    echo "" >> .bashrc
+    echo "source /usr/local/bin/virtualenvwrapper.sh" >> .bashrc
+    exit
 
 ### Clone your repo
     git clone git@github.com:jobdash/fabricdemo.git
