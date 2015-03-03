@@ -43,13 +43,20 @@ Add the following line
     touch ~/.virtualenvs/jobdash_env/.project
     echo "/home/ubuntu/fabricdemo" >> ~/.virtualenvs/fabdemo/.project
 
+### Add ssh key to github
+ssh-keygen -t rsa -C <your@email.com>
+$ cat ~/.ssh/id_rsa.pub
+
 ### Clone your repo
     git clone git@github.com:jobdash/fabricdemo.git
+
+### Use virtualenv
+    workon fabdemo
 
 ### Install Pip requirements
     pip install -r requirements.txt
 
-### Copy server files
+### Setup server WORK TO BE DONE HERE
 
 ### Start the server
     service nginx restart
