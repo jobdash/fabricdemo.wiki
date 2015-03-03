@@ -1,5 +1,5 @@
 ### Set up your server and user
-* Go to Digital Ocean or AWS.
+* Go to your IAAS, PAAS, host of choice
 * Setup the server
 * Setup the users
 
