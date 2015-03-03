@@ -9,6 +9,15 @@
 ### Login to the server
     ssh root@107.170.250.36
 
+### Create the user
+    adduser root
+
+### Update the OS
+    sudo apt-get update
+    sudo apt-get dist-upgrade
+    sudo apt-get autoremove
+    sudo reboot
+
 ### Install packages on server
     apt-get install build-essential git libncurses5-dev nginx python-dev python-pip supervisor
 
