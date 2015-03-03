@@ -6,7 +6,7 @@
     ssh-copy-id root@<ip.address>
 
 ### Login to the server
-    ssh root@107.170.250.36
+    ssh root@<ip.address>
 
 ### Create the user and give root privileges
     adduser ubuntu
