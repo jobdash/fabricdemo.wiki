@@ -1,17 +1,19 @@
 ### Set up your server and user
 * Go to Digital Ocean or AWS.
 * Setup the server
-* Setup the user
+* Setup the users
 
 ### Set up your credentials on the server
     ssh-copy-id root@<ip-address>
 
 ### Set up your host in settings
-* 
+* Go to django settings directory
+* Add server settings to various settings.py files
 
 ### Start the server
+* Fire up gunicorn
 
-### Set up users
+   GUNICORN COMMAND HERE
 
 ### Clone your repo
     git clone git@github.com:jobdash/fabricdemo.git
