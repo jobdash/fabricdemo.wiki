@@ -9,8 +9,9 @@
 ### Login to the server
     ssh root@107.170.250.36
 
-### Create the user
+### Create the user and give root privileges
     adduser root
+    visudo
 
 ### Update the OS
     sudo apt-get update
