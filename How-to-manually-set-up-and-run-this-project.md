@@ -22,14 +22,10 @@ pip install virtualenvwrapper
 ### Copy server files
 
 ### Start the server
-* Fire up gunicorn
-
-   GUNICORN COMMAND HERE
-
-
+    service nginx restart
 
 ### Virtualenv
-    mkvirtualenv fabdemo
+    virtualenv fabdemo
 
 
 
