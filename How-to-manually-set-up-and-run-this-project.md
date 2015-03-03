@@ -65,7 +65,7 @@ Add the following line
     sudo vim /etc/nginx/sites-available/fabricdemo.conf
 
 ### Start the server
-    service nginx restart
+    sudo service nginx restart
 
 ### Gunicorn
     service supervisor stop
