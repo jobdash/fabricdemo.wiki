@@ -6,6 +6,9 @@
 ### Set up your credentials on the server
     ssh-copy-id root@<ip-address>
 
+### Login to the server
+    ssh root@107.170.250.36
+
 ### Install packages on server
     apt get install build-essential git libncurses5-dev nginx python-dev python-pip supervisor
 
