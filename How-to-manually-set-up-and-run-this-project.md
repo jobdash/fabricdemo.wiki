@@ -6,9 +6,7 @@
 ### Set up your credentials on the server
     ssh-copy-id root@<ip-address>
 
-### Set up your host in settings
-* Go to django settings directory
-* Add server settings to various settings.py files
+### Copy server files
 
 ### Start the server
 * Fire up gunicorn
