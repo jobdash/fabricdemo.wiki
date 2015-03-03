@@ -4,19 +4,23 @@
 * Setup the users
 
 ### Set up your credentials on the server
-    ssh-copy-id root@<ip-address>
+    ssh-copy-id root@<ip.address>
 
 ### Login to the server
     ssh root@107.170.250.36
 
-### Create the user and 
-    adduser root
+### Create the user and give root privileges
+    adduser ubuntu
     visudo
-
-### Give root privileges
 
 ### User privilege specification
     root    ALL=(ALL:ALL) ALL
+Add the following line
+
+    ubuntu  ALL=(ALL) NOPASSWD: ALL
+
+#### Copy user's ssh key to server
+    ssh-copy-id -i ubuntu@<ip.address>
 
 ### Update the OS
     sudo apt-get update
