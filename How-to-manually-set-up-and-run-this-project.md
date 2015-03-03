@@ -1,4 +1,7 @@
-### Set up your server
+### Set up your server and user
+* Go to Digital Ocean or AWS.
+* Setup the server
+* Setup the user
 
 ### Set up your credentials on the server
     ssh-copy-id root@<ip-address>
