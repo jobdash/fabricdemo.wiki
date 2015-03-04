@@ -65,6 +65,7 @@ Add the following line
     sudo service nginx restart
 
 ### Gunicorn
+
     sudo service supervisor restart
 
 ## Run django
