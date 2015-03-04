@@ -65,8 +65,7 @@ Add the following line
     sudo service nginx restart
 
 ### Gunicorn
-    service supervisor stop
-    service supervisor start
+    sudo service supervisor restart
 
 ## Run django
     ./manage.py runserver --settings=fabdemo.settings.dev
