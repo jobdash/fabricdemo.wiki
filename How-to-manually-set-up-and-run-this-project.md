@@ -65,8 +65,18 @@ Add the following line
     sudo service nginx restart
 
 ### Gunicorn
+Create the gunicorn supervisor configuration
 
-    sudo service supervisor restart
+    sudo touch /etc/supervisor/conf.d/gunicorn.conf
+    sudo vim /etc/supervisor/conf.d/gunicorn.conf 
 
-## Run django
-    ./manage.py runserver --settings=fabdemo.settings.dev
+Load the new configuration file
+    
+    sudo supervisorctl reread
+    sudo supervisorctl reload
+
+Make sure the gunicorn is started
+
+    sudo service supervisor restart gunicorn
+
+Test that the application is up by going to `<ip.address>/hello/`
